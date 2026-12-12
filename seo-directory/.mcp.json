@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seo-directory": {
+      "type": "http",
+      "url": "https://seodirectory.io/mcp"
+    }
+  }
+}

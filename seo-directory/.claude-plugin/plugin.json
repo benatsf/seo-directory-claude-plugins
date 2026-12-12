@@ -1,0 +1,25 @@
+{
+  "name": "seo-directory",
+  "displayName": "SEO Directory",
+  "version": "1.0.0",
+  "description": "Search products listed on SEO Directory, read a listing, check launch dates and prepare a submission draft with Claude. Read-only; nothing is submitted from the chat.",
+  "author": {
+    "name": "SEO Directory",
+    "email": "support@seodirectory.io",
+    "url": "https://seodirectory.io"
+  },
+  "homepage": "https://seodirectory.io/ai-assistants",
+  "license": "MIT",
+  "keywords": [
+    "software directory",
+    "startup directory",
+    "product discovery",
+    "product launch",
+    "launch dates"
+  ],
+  "privacyPolicyUrl": "https://seodirectory.io/privacy",
+  "termsOfServiceUrl": "https://seodirectory.io/terms",
+  "icon": "./logo.png",
+  "documentationUrl": "https://seodirectory.io/ai-assistants",
+  "supportUrl": "https://seodirectory.io/ai-assistants"
+}
